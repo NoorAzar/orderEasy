@@ -1,0 +1,40 @@
+
+.top-bar{
+    background: #7C3AED;
+    color: white;
+}
+
+.purple-color{
+    color: #6F47EB;
+    background-color: #D8DBFB;
+}
+
+.text-20{
+    font-size: 20px !important;
+}
+
+.hero-bg{
+ background-color: #EFF0FC;
+}
+
+.grey-text{
+    color:#5E5D6D
+}
+
+.text-12{
+    font-size: 12px;
+}
+
+
+.text-16{
+    font-size:16px;
+}
+
+.soft-purple{
+    background-color: #D8DBFB;
+}
+
+.purple-bg{
+    background-color: #6F47EB;
+    color:white;
+}
